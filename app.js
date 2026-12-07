@@ -48,6 +48,10 @@
     modalFeatures: document.getElementById('modal-features'),
     modalReqs: document.getElementById('modal-reqs'),
     modalMeta: document.getElementById('modal-meta'),
+    modalDescWrap: document.getElementById('modal-description-wrap'),
+    modalDesc: document.getElementById('modal-description'),
+    modalAiWrap: document.getElementById('modal-ai-wrap'),
+    modalAi: document.getElementById('modal-ai'),
   };
 
   function formatBytes(bytes) {
@@ -105,6 +109,7 @@
         m.category,
         m.badge,
         m.tagline,
+        (m.description || '').replace(/<[^>]+>/g, ' '),
         ...(m.features || []).map((f) => `${f.t} ${f.s}`),
       ].join(' ').toLowerCase();
       return haystack.includes(q);
@@ -226,6 +231,33 @@
     }
   }
 
+  function formatAiDisclosure(text) {
+    const lines = String(text || '').trim().split(/\r?\n/);
+    const out = [];
+    let list = [];
+    const flushList = () => {
+      if (list.length) {
+        out.push(`<ul>${list.map((it) => `<li>${escapeHtml(it)}</li>`).join('')}</ul>`);
+        list = [];
+      }
+    };
+    for (const rawLine of lines) {
+      const line = rawLine.trim();
+      if (!line) {
+        flushList();
+        continue;
+      }
+      if (line.startsWith('- ')) {
+        list.push(line.slice(2).trim());
+      } else {
+        flushList();
+        out.push(`<p>${escapeHtml(line)}</p>`);
+      }
+    }
+    flushList();
+    return out.join('');
+  }
+
   function openModal(slug, updateHash = true) {
     const mod = state.mods.find((m) => m.slug === slug);
     if (!mod) return;
@@ -268,7 +300,25 @@
       <dt>License</dt><dd>MIT Open Source</dd>
     `;
 
+    if (mod.description) {
+      els.modalDesc.innerHTML = mod.description;
+      els.modalDescWrap.hidden = false;
+    } else {
+      els.modalDesc.innerHTML = '';
+      els.modalDescWrap.hidden = true;
+    }
+
+    if (mod.aiDisclosure) {
+      els.modalAi.innerHTML = formatAiDisclosure(mod.aiDisclosure);
+      els.modalAiWrap.hidden = false;
+    } else {
+      els.modalAi.innerHTML = '';
+      els.modalAiWrap.hidden = true;
+    }
+
     els.modal.hidden = false;
+    const dialog = els.modal.querySelector('.modal-dialog');
+    if (dialog) dialog.scrollTop = 0;
     document.body.style.overflow = 'hidden';
 
     if (updateHash) {
