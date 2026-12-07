@@ -115,64 +115,6 @@
     "aiDisclosure": "I used Claude (Anthropic's AI) and Google Antigravity (Gemini) as pair-programming assistants. I designed the passenger operations workflow, directed every feature (Timetable Mode, station sidings, meets, fueling, wye turns, overnight layovers, per-station track selection, fuel stop exclusions, and rerouting), triaged player bug reports, and tested every build in-game; the AI assistants inspected Railroader's APIs and player logs, wrote and refactored the C# mod code, and drafted documentation. No AI-generated artwork or 3D assets are included; all screenshots were captured in-game."
   },
   {
-    "slug": "whittier-sawmill-bmr-fix",
-    "title": "East Whittier Sawmill + BMR Fix",
-    "category": "Industries & Track",
-    "kind": "data",
-    "mow": true,
-    "accent": "#e5a24a",
-    "badge": "Data Mod · No DLL",
-    "tagline": "Fixes the broken sawmill bypass switch and waypoint errors between BMR East Whittier Yard 0.2.16 and Chilly’s Sawmill 1.1.5.",
-    "requirements": [
-      "Railroader 0.6+",
-      "BMR East Whittier Yard (MoW) ==0.2.16",
-      "Chilly’s East Whittier Sawmill ==1.1.5"
-    ],
-    "features": [
-      {
-        "t": "Clean bypass switch & frog",
-        "s": "Realigns N3dmxkn5p at Nsc50mlco — restores frog, stand & 211 m turnout"
-      },
-      {
-        "t": "Smooth yard ladder",
-        "s": "Restores BMR 0.2.16’s yaw at Nsc506r0l, removing Chilly’s 4.9° kink"
-      },
-      {
-        "t": "No duplicate track",
-        "s": "Removes duplicate Pulpwood Yard segment S3dmxdy9e (fixes deg-4 node)"
-      },
-      {
-        "t": "Orphan node cleanup",
-        "s": "Removes two 0-segment orphan nodes left in Chilly 1.1.5"
-      },
-      {
-        "t": "Strictly version-pinned",
-        "s": "Safe if either BMR or Chilly releases an update"
-      }
-    ],
-    "shots": [
-      {
-        "src": "images/whittier-sawmill-bmr-fix.webp",
-        "pos": "56% 62%",
-        "caption": "After: clean switch, frog, and turnout clearance"
-      },
-      {
-        "src": "images/whittier-sawmill-bmr-fix-2.webp",
-        "pos": "56% 58%",
-        "caption": "Before: overlapping rails without a valid frog"
-      }
-    ],
-    "repo": "https://github.com/jamesplotts/whittier-sawmill-bmr-fix",
-    "version": "v0.1.0",
-    "publishedAt": "2026-12-06T16:04:51Z",
-    "releaseUrl": "https://github.com/jamesplotts/whittier-sawmill-bmr-fix/releases/tag/v0.1.0",
-    "zipName": "WhittierSawmillBmrFix_0.1.0.zip",
-    "zipSize": 3659,
-    "zipUrl": "https://github.com/jamesplotts/whittier-sawmill-bmr-fix/releases/download/v0.1.0/WhittierSawmillBmrFix_0.1.0.zip",
-    "description": "<p>When BMR East Whittier Yard updated to <strong>0.2.16</strong>, it shifted the yard track at <em>Nsc50mlco</em> about 4 m north-northeast—right onto Chilly's East Whittier Sawmill <strong>1.1.5</strong>'s hardcoded sawmill bypass node (<em>N3dmxkn5p</em>). The two legs overlap with no frog, causing broken switch geometry and waypoint routing errors.</p>\n<p>This lightweight data patch loads after both mods and fixes the alignment mismatch along with a few other graph bugs in Chilly's 1.1.5 map. It does not redistribute any files from either mod.</p>\n<h4>What it fixes</h4>\n<ul><li><strong>Sawmill bypass junction (<em>Nsc50mlco</em> / <em>N3dmxkn5p</em>):</strong> Repositions <em>N3dmxkn5p</em> level with the yard at a clean diverging angle, restoring a proper frog (23.2 m from the points, 0.00 cm vertical mismatch), a smooth monotonic turnout (211 m radius), a gentle continuation into <em>N3dmxtc65</em> (1,119 m radius), and over 5 m of track-center clearance from the yard lead.</li><li><strong>Yard ladder switch kink (<em>Nsc506r0l</em>):</strong> Restores BMR 0.2.16's updated yaw (303.66°), which Chilly 1.1.5 overwrote with an older angle (298.79°). Smooths out the yard lead curve (<em>Ssc504673</em> improves from 55 m to 133 m radius).</li><li><strong>Duplicate Pulpwood Yard segment (<em>S3dmxdy9e</em>):</strong> Chilly 1.1.5 defines two segments (<em>S3dmxdy9e</em> and <em>S3dmxoqvm</em>) between the exact same two nodes (<em>N3dmxn2t0</em> and <em>N3dmx2rhy</em>), creating a broken degree-4 switch node. Deletes the duplicate <em>S3dmxdy9e</em> while keeping <em>S3dmxoqvm</em>, restoring a clean degree-3 switch with a proper frog at 14.2 m.</li><li><strong>Orphan nodes:</strong> Removes Chilly's two 0-segment orphan nodes (<em>N3dmxsfhi</em> and <em>Nsc50l94t</em>).</li></ul>\n<h4>Version pinning</h4>\n<p>This patch strictly requires <strong>BMR East Whittier Yard ==0.2.16</strong> and <strong>Chilly's East Whittier Sawmill ==1.1.5</strong>. That's intentional: if either mod updates and fixes the alignment itself, Railroader will flag the dependency instead of silently applying stale coordinate overrides.</p>\n<h4>Install</h4>\n<ol><li>Unzip into <strong>Documents\\Railroader\\Mods\\</strong>. You should end up with <strong>Mods\\WhittierSawmillBmrFix\\</strong> holding Info.json, Data and Scripts.</li><li>On the main menu, open <strong>Mods</strong> and enable <strong>East Whittier Sawmill + BMR Yard Fix</strong>. It's a data mod, so it doesn't need Allow Unsafe DLL Mods.</li></ol>\n<p>On Linux with Proton, the Mods folder is inside the game's prefix: <em>steamapps/compatdata/1683150/pfx/drive_c/users/steamuser/Documents/Railroader/Mods/</em></p>\n<p><strong>Existing saves:</strong> No BMR yard tracks are moved, so cars parked in the yard aren't disturbed. Move any cars or engines off the eastern end of Chilly's sawmill bypass before loading for the first time.</p>\n<p><strong>Compatible with <a href=\\\"#mod=wittiersawmillrunaround\\\">Whittier Saw Mill Runaround</a></strong> (different ends of the sawmill track, zero overlap).</p><details class=\"desc-changelog\"><summary>Changelog</summary><div class=\"desc-changelog-body\"><ul><li><strong>0.1.0:</strong> Initial release for BMR East Whittier Yard 0.2.16 + Chilly's East Whittier Sawmill 1.1.5.</li></ul>\n<h4>Source</h4>\n<p>MIT licensed, with the Python verification script that checks every switch frog, curve radius, and clearance in the Whittier area: <a href=\"https://github.com/jamesplotts/whittier-sawmill-bmr-fix\" target=\"_blank\" rel=\"noopener\">github.com/jamesplotts/whittier-sawmill-bmr-fix</a></p></div></details>",
-    "aiDisclosure": "I used Google Antigravity (Gemini) as a coding assistant. I spotted the track alignment bug and waypoint errors in game, decided to ship it as a strictly version-pinned compatibility patch, and tested everything in game; Antigravity diffed BMR East Whittier Yard 0.2.13 vs 0.2.16 against Chilly's East Whittier Sawmill 1.1.5 to pinpoint the broken switch at Nsc50mlco, found the stale Nsc506r0l rotation, duplicate Pulpwood Yard segment S3dmxdy9e, and orphan nodes, computed the realigned bypass coordinates so the frog and turnout geometry check out cleanly in 3D, and wrote the patch mod, Python verification script, and documentation. No AI-generated game assets or artwork were used; all screenshots were captured in-game."
-  },
-  {
     "slug": "graffiti",
     "title": "Graffiti",
     "category": "Locomotives, Stock & Liveries",
