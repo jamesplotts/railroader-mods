@@ -821,6 +821,7 @@ body {
   width: min(940px, 100%);
   max-height: calc(100vh - 2.5rem);
   overflow-y: auto;
+  overflow-x: hidden;
   background: var(--bg-elev);
   border: 1px solid var(--border-strong);
   border-radius: 16px;
@@ -979,6 +980,10 @@ body {
   border-top: 1px solid var(--border);
 }
 
+.modal-columns > * {
+  min-width: 0;
+}
+
 .modal-columns h3 {
   font-size: 0.82rem;
   font-weight: 700;
@@ -1076,6 +1081,8 @@ body {
   font-size: 0.94rem;
   line-height: 1.55;
   color: #dcd4c2;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .modal-description h4 {
@@ -1195,6 +1202,8 @@ body {
   font-size: 0.9rem;
   line-height: 1.5;
   color: #cfc6b3;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .modal-ai p {
