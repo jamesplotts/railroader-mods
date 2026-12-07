@@ -103,12 +103,12 @@
       }
     ],
     "repo": "https://github.com/jamesplotts/conductor",
-    "version": "v0.2.12",
-    "publishedAt": "2026-12-06T20:54:28Z",
-    "releaseUrl": "https://github.com/jamesplotts/conductor/releases/tag/v0.2.12",
-    "zipName": "Conductor_0.2.12.zip",
-    "zipSize": 958021,
-    "zipUrl": "https://github.com/jamesplotts/conductor/releases/download/v0.2.12/Conductor_0.2.12.zip"
+    "version": "v0.2.13",
+    "publishedAt": "2026-12-07T13:32:10Z",
+    "releaseUrl": "https://github.com/jamesplotts/conductor/releases/tag/v0.2.13",
+    "zipName": "Conductor_0.2.13.zip",
+    "zipSize": 958696,
+    "zipUrl": "https://github.com/jamesplotts/conductor/releases/download/v0.2.13/Conductor_0.2.13.zip"
   },
   {
     "slug": "whittier-sawmill-bmr-fix",
