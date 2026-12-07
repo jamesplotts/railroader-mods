@@ -1215,6 +1215,45 @@ body {
   margin-bottom: 0.35rem;
 }
 
+.modal-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.modal-section-head h3 {
+  margin: 0;
+}
+
+.discussion-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.discussion-link:hover {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+.discussion-note {
+  margin: 0 0 0.9rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.giscus-host {
+  min-height: 160px;
+  padding: 0.85rem 1rem;
+  background: #141210;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;

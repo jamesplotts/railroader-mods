@@ -52,6 +52,7 @@
     modalDesc: document.getElementById('modal-description'),
     modalAiWrap: document.getElementById('modal-ai-wrap'),
     modalAi: document.getElementById('modal-ai'),
+    modalGiscus: document.getElementById('modal-giscus'),
   };
 
   function formatBytes(bytes) {
@@ -258,6 +259,28 @@
     return out.join('');
   }
 
+  function mountGiscus(mod) {
+    if (!els.modalGiscus) return;
+    els.modalGiscus.innerHTML = '';
+    const script = document.createElement('script');
+    script.src = 'https://giscus.app/client.js';
+    script.async = true;
+    script.crossOrigin = 'anonymous';
+    script.setAttribute('data-repo', 'jamesplotts/railroader-mods');
+    script.setAttribute('data-repo-id', 'R_kgDOWKMC4w');
+    script.setAttribute('data-category', 'General');
+    script.setAttribute('data-category-id', 'DIC_kwDOWKMC484DM48T');
+    script.setAttribute('data-mapping', 'specific');
+    script.setAttribute('data-term', mod.title);
+    script.setAttribute('data-strict', '1');
+    script.setAttribute('data-reactions-enabled', '1');
+    script.setAttribute('data-emit-metadata', '0');
+    script.setAttribute('data-input-position', 'top');
+    script.setAttribute('data-theme', 'noborder_dark');
+    script.setAttribute('data-lang', 'en');
+    els.modalGiscus.appendChild(script);
+  }
+
   function openModal(slug, updateHash = true) {
     const mod = state.mods.find((m) => m.slug === slug);
     if (!mod) return;
@@ -316,6 +339,8 @@
       els.modalAiWrap.hidden = true;
     }
 
+    mountGiscus(mod);
+
     els.modal.hidden = false;
     const dialog = els.modal.querySelector('.modal-dialog');
     if (dialog) dialog.scrollTop = 0;
@@ -330,6 +355,7 @@
     if (els.modal.hidden) return;
     els.modal.hidden = true;
     document.body.style.overflow = '';
+    if (els.modalGiscus) els.modalGiscus.innerHTML = '';
     state.activeMod = null;
     if (location.hash.startsWith('#mod=')) {
       history.replaceState(null, '', location.pathname + location.search);
