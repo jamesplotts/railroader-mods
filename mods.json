@@ -1,0 +1,1210 @@
+[
+  {
+    "slug": "ela-meat-packing",
+    "title": "Ela Meat Packing Plant",
+    "category": "Industries & Track",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#d97a41",
+    "badge": "4 Tracks \u00b7 5 Chutes \u00b7 Live Yards",
+    "tagline": "Four-track meat packing complex north of the Ela siding \u2014 live cattle, cowboys, swinging gates, semi truck & dusk/dawn lights.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)",
+      "SCOLD LOAD ID (scold/scold)",
+      "RTM Asset Pack (rtm.mow/asset-pack)",
+      "A stock car mod (e.g. Rio Grande Rolling Stock)"
+    ],
+    "features": [
+      {
+        "t": "4 tracks & 5 1-car stock chutes",
+        "s": "MP-1 Reefer/Icing, MP-2 Stockyard + parallel holding siding & MP-3 Hide/Supply"
+      },
+      {
+        "t": "Live cattle herd & unloading",
+        "s": "Sculpted herd scales with livestock storage; unloads down aligned chutes & North Alley"
+      },
+      {
+        "t": "19 swinging gates & 7 crew avatars",
+        "s": "Stetson cowboys (socializing when empty) & Scale Clerk stepping out for semis"
+      },
+      {
+        "t": "Animated 1940s-50s cattle semi",
+        "s": "Yields at spur crossing, split-weighs on scale, backs in & unloads cattle"
+      },
+      {
+        "t": "Automated dusk/dawn lighting",
+        "s": "10 yard poles, 16 icing-platform spotlights & night-only worker lanterns"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/ela-meat-packing.webp",
+        "pos": "56% 42%",
+        "caption": "Overview of the 4-track Ela Meat Packing complex"
+      },
+      {
+        "src": "images/ela-meat-packing-2.webp",
+        "pos": "56% 62%",
+        "caption": "Stockyard chutes, swinging gates, and live cattle herd"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/ela-meat-packing",
+    "version": "v0.2.0",
+    "publishedAt": "2026-12-07T05:02:30Z",
+    "releaseUrl": "https://github.com/jamesplotts/ela-meat-packing/releases/tag/v0.2.0",
+    "zipName": "ElaMeatPacking_0.2.0.zip",
+    "zipSize": 5818192,
+    "zipUrl": "https://github.com/jamesplotts/ela-meat-packing/releases/download/v0.2.0/ElaMeatPacking_0.2.0.zip"
+  },
+  {
+    "slug": "conductor",
+    "title": "Conductor",
+    "category": "Operations & Automation",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#e3b25a",
+    "badge": "Automated Passenger Runs",
+    "tagline": "Pick the stations and press Start: your passenger train runs the line by itself, all day.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Station to station",
+        "s": "Waits for passengers off and on, turns back at the ends"
+      },
+      {
+        "t": "Uses passing sidings",
+        "s": "Stops clear of the main and waits for oncoming trains"
+      },
+      {
+        "t": "Fuel stops",
+        "s": "Pulls in for coal, water or diesel when the engine runs low"
+      },
+      {
+        "t": "Turns on wyes",
+        "s": "Engine on the front for the trip home, run-arounds too"
+      },
+      {
+        "t": "Lays up overnight",
+        "s": "Parks on a repair track, back in service at 6 am"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/conductor.webp",
+        "pos": "50% 40%",
+        "caption": "Passenger train running automated station service"
+      },
+      {
+        "src": "images/conductor-2.webp",
+        "pos": "50% 10%",
+        "caption": "Conductor window with station schedule and live log"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/conductor",
+    "version": "v0.2.12",
+    "publishedAt": "2026-12-06T20:54:28Z",
+    "releaseUrl": "https://github.com/jamesplotts/conductor/releases/tag/v0.2.12",
+    "zipName": "Conductor_0.2.12.zip",
+    "zipSize": 958021,
+    "zipUrl": "https://github.com/jamesplotts/conductor/releases/download/v0.2.12/Conductor_0.2.12.zip"
+  },
+  {
+    "slug": "whittier-sawmill-bmr-fix",
+    "title": "East Whittier Sawmill + BMR Fix",
+    "category": "Industries & Track",
+    "kind": "data",
+    "mow": true,
+    "accent": "#e5a24a",
+    "badge": "Data Mod \u00b7 No DLL",
+    "tagline": "Fixes the broken sawmill bypass switch and waypoint errors between BMR East Whittier Yard 0.2.16 and Chilly\u2019s Sawmill 1.1.5.",
+    "requirements": [
+      "Railroader 0.6+",
+      "BMR East Whittier Yard (MoW) ==0.2.16",
+      "Chilly\u2019s East Whittier Sawmill ==1.1.5"
+    ],
+    "features": [
+      {
+        "t": "Clean bypass switch & frog",
+        "s": "Realigns N3dmxkn5p at Nsc50mlco \u2014 restores frog, stand & 211 m turnout"
+      },
+      {
+        "t": "Smooth yard ladder",
+        "s": "Restores BMR 0.2.16\u2019s yaw at Nsc506r0l, removing Chilly\u2019s 4.9\u00b0 kink"
+      },
+      {
+        "t": "No duplicate track",
+        "s": "Removes duplicate Pulpwood Yard segment S3dmxdy9e (fixes deg-4 node)"
+      },
+      {
+        "t": "Orphan node cleanup",
+        "s": "Removes two 0-segment orphan nodes left in Chilly 1.1.5"
+      },
+      {
+        "t": "Strictly version-pinned",
+        "s": "Safe if either BMR or Chilly releases an update"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/whittier-sawmill-bmr-fix.webp",
+        "pos": "56% 62%",
+        "caption": "After: clean switch, frog, and turnout clearance"
+      },
+      {
+        "src": "images/whittier-sawmill-bmr-fix-2.webp",
+        "pos": "56% 58%",
+        "caption": "Before: overlapping rails without a valid frog"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/whittier-sawmill-bmr-fix",
+    "version": "v0.1.0",
+    "publishedAt": "2026-12-06T16:04:51Z",
+    "releaseUrl": "https://github.com/jamesplotts/whittier-sawmill-bmr-fix/releases/tag/v0.1.0",
+    "zipName": "WhittierSawmillBmrFix_0.1.0.zip",
+    "zipSize": 3659,
+    "zipUrl": "https://github.com/jamesplotts/whittier-sawmill-bmr-fix/releases/download/v0.1.0/WhittierSawmillBmrFix_0.1.0.zip"
+  },
+  {
+    "slug": "graffiti",
+    "title": "Graffiti",
+    "category": "Locomotives, Stock & Liveries",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#ff8c38",
+    "badge": "1,200 Overlays + Custom PNGs",
+    "tagline": "Overlay authentic freight train graffiti on any car without changing its livery or paint scheme.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "1,200 unique overlays + Custom PNGs",
+        "s": "Real-freight burners, wholecar murals, crossing jokes, monikers & 290 yard scribbles"
+      },
+      {
+        "t": "Ground-reach & wholecars",
+        "s": "Flush to the bottom sill at realistic standing reach, or full sill-to-eave murals"
+      },
+      {
+        "t": "Every car in the game",
+        "s": "All 90 vanilla cars measured from 3D models, plus automatic modded-car support"
+      },
+      {
+        "t": "Manual or Auto mode",
+        "s": "Tag per car, per side, or whole consist \u2014 or enable configurable Auto-Tag"
+      },
+      {
+        "t": "Drop-in Custom folder",
+        "s": "Drop transparent PNGs into Documents/Railroader/GraffitiCustom/ with live reload"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/graffiti.webp",
+        "pos": "50% 55%",
+        "caption": "Freight train cars with projected graffiti overlays"
+      },
+      {
+        "src": "images/graffiti-2.webp",
+        "pos": "25% 58%",
+        "caption": "In-game Graffiti browser and Auto/Manual controls"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/graffiti",
+    "version": "v0.4.0",
+    "publishedAt": "2026-12-07T13:16:10Z",
+    "releaseUrl": "https://github.com/jamesplotts/graffiti/releases/tag/v0.4.0",
+    "zipName": "Graffiti_0.4.0.zip",
+    "zipSize": 72417160,
+    "zipUrl": "https://github.com/jamesplotts/graffiti/releases/download/v0.4.0/Graffiti_0.4.0.zip"
+  },
+  {
+    "slug": "riogrande-liveries",
+    "title": "Rio Grande Liveries",
+    "category": "Locomotives, Stock & Liveries",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#f0a63a",
+    "badge": "18 Schemes \u00b7 Real Heralds",
+    "tagline": "Denver & Rio Grande Western paint schemes for the game\u2019s own cars and engines, heralds and all.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Six freight car heralds",
+        "s": "1926 Scenic Line through the 1967 Action Road"
+      },
+      {
+        "t": "Boxcars, gondolas, hoppers",
+        "s": "Plus tank cars and all four cabooses"
+      },
+      {
+        "t": "F7A and F7B schemes",
+        "s": "Prototype, Prospector, Single Stripe, Gold and Silver"
+      },
+      {
+        "t": "GP9, SW1 and passenger cars",
+        "s": "Black and orange, switcher scheme, and Rio Grande maroon"
+      },
+      {
+        "t": "Every colour adjustable",
+        "s": "Body, roof, lettering, herald and stripes stay customizable"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/riogrande-liveries.webp",
+        "pos": "50% 60%",
+        "caption": "D&RGW F7A/B and freight cars in Rio Grande liveries"
+      },
+      {
+        "src": "images/riogrande-liveries-2.webp",
+        "pos": "70% 50%",
+        "caption": "Rio Grande freight car heralds and weathering"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/riogrande-liveries",
+    "version": "v0.1.2",
+    "publishedAt": "2026-12-04T12:41:50Z",
+    "releaseUrl": "https://github.com/jamesplotts/riogrande-liveries/releases/tag/v0.1.2",
+    "zipName": "RioGrande_0.1.2.zip",
+    "zipSize": 3124784,
+    "zipUrl": "https://github.com/jamesplotts/riogrande-liveries/releases/download/v0.1.2/RioGrande_0.1.2.zip"
+  },
+  {
+    "slug": "dillsborosanity",
+    "title": "Dillsboro Sanity",
+    "category": "Industries & Track",
+    "kind": "data",
+    "mow": true,
+    "accent": "#e5a24a",
+    "badge": "Data Mod \u00b7 No DLL",
+    "tagline": "Through-track fueling at Dillsboro Engine Service, with two long repair tracks moved to the far side of the roundhouse.",
+    "requirements": [
+      "Railroader 0.6+"
+    ],
+    "features": [
+      {
+        "t": "Mainline tie-in",
+        "s": "Extends the west bypass north into the main \u2014 fuel from either direction"
+      },
+      {
+        "t": "Coal, water & diesel",
+        "s": "Moved onto the through track so trains stop and roll right on"
+      },
+      {
+        "t": "Dedicated supply spur",
+        "s": "Coal, diesel and Engine Service Delivery clear of the through track"
+      },
+      {
+        "t": "Two long repair tracks",
+        "s": "98 m and 86 m spans on the east side of the turntable and roundhouse"
+      },
+      {
+        "t": "Milestone ready",
+        "s": "Unlocks with Dillsboro Engine Service; zero startup warnings"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/dillsborosanity.webp",
+        "pos": "58% 40%",
+        "caption": "Through-track coal, water, and diesel servicing at Dillsboro"
+      },
+      {
+        "src": "images/dillsborosanity-2.webp",
+        "pos": "42% 50%",
+        "caption": "East-side repair tracks behind the roundhouse"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/dillsborosanity",
+    "version": "v0.1.0",
+    "publishedAt": "2026-12-01T04:50:06Z",
+    "releaseUrl": "https://github.com/jamesplotts/dillsborosanity/releases/tag/v0.1.0",
+    "zipName": "DillsboroSanity_0.1.0.zip",
+    "zipSize": 5135,
+    "zipUrl": "https://github.com/jamesplotts/dillsborosanity/releases/download/v0.1.0/DillsboroSanity_0.1.0.zip"
+  },
+  {
+    "slug": "runaround",
+    "title": "Runaround",
+    "category": "Operations & Automation",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#e89b48",
+    "badge": "One-Click Run Around",
+    "tagline": "Right-click the engine\u2019s name and send it around its train to the opposite end.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "One right-click",
+        "s": "Right-click the locomotive designation in the engine window"
+      },
+      {
+        "t": "Checks the route first",
+        "s": "Stays coupled with a toast if there\u2019s no clear path around"
+      },
+      {
+        "t": "Clean disconnect",
+        "s": "Closes angle cocks, parts hoses, sets handbrakes on the cars"
+      },
+      {
+        "t": "MU & double-headers",
+        "s": "Keeps coupled locos and tenders together as one unit"
+      },
+      {
+        "t": "Ready to roll",
+        "s": "Couples on the far end, hooks up air and releases handbrakes"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/runaround.webp",
+        "pos": "50% 35%",
+        "caption": "Locomotive automatically running around its consist"
+      },
+      {
+        "src": "images/runaround-2.webp",
+        "pos": "50% 40%",
+        "caption": "Coupling cleanly onto the opposite end of the train"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/runaround",
+    "version": "v0.1.0",
+    "publishedAt": "2026-12-01T04:53:30Z",
+    "releaseUrl": "https://github.com/jamesplotts/runaround/releases/tag/v0.1.0",
+    "zipName": "Runaround_0.1.0.zip",
+    "zipSize": 12824,
+    "zipUrl": "https://github.com/jamesplotts/runaround/releases/download/v0.1.0/Runaround_0.1.0.zip"
+  },
+  {
+    "slug": "rotary-snow-plow",
+    "title": "ALCO-Cooke Rotary Snow Plow",
+    "category": "Locomotives, Stock & Liveries",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#7ec8e3",
+    "badge": "UP 900074 \u00b7 1922",
+    "tagline": "Union Pacific 900074 (1922) and its matching USRA coal and water tender, built from the folio diagram.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "10-scoop cutting wheel",
+        "s": "Reversible knives, nose spikes, spinning with realistic inertia"
+      },
+      {
+        "t": "Flip-over snow chute",
+        "s": "Single-plane hood flips left or right to redirect the snow plume"
+      },
+      {
+        "t": "Smoke, snow & steam",
+        "s": "Stack exhaust, chute snow stream and swirling wheel mist"
+      },
+      {
+        "t": "Burns coal and water",
+        "s": "Draws from the coupled USRA tender; refills at towers"
+      },
+      {
+        "t": "Full cab interior",
+        "s": "Seafoam-green carlines, staybolt boiler, gears and gauges"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/rotary-snow-plow.webp",
+        "pos": "68% 55%",
+        "caption": "UP 900074 ALCO-Cooke rotary snow plow with matching USRA tender"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/rotary-snow-plow",
+    "version": "v0.1.1",
+    "publishedAt": "2026-11-29T07:12:51Z",
+    "releaseUrl": "https://github.com/jamesplotts/rotary-snow-plow/releases/tag/v0.1.1",
+    "zipName": "RotarySnowPlow_0.1.1.zip",
+    "zipSize": 6506449,
+    "zipUrl": "https://github.com/jamesplotts/rotary-snow-plow/releases/download/v0.1.1/RotarySnowPlow_0.1.1.zip"
+  },
+  {
+    "slug": "hotbar",
+    "title": "HotBar",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#6fb7e3",
+    "badge": "Camera Shortcuts",
+    "tagline": "Shortcuts to your cars and engines. One click and the camera is there.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Add Shortcut",
+        "s": "Right on every car\u2019s and engine\u2019s Car tab"
+      },
+      {
+        "t": "Name it your way",
+        "s": "Keep D&RGW 251, or give it any custom label"
+      },
+      {
+        "t": "One click to jump",
+        "s": "Top-right HotBar button drops down your shortcut list"
+      },
+      {
+        "t": "Edit List",
+        "s": "Reorder shortcuts up and down, or remove them anytime"
+      },
+      {
+        "t": "Knows where cars are",
+        "s": "Cars away through an interchange are greyed out till they return"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/hotbar.webp",
+        "pos": "50% 50%",
+        "caption": "HotBar dropdown listing quick camera shortcuts to engines and cars"
+      },
+      {
+        "src": "images/hotbar-2.webp",
+        "pos": "0% 0%",
+        "caption": "Top-right HotBar toolbar button"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/hotbar",
+    "version": "v0.1.2",
+    "publishedAt": "2026-11-30T04:41:54Z",
+    "releaseUrl": "https://github.com/jamesplotts/hotbar/releases/tag/v0.1.2",
+    "zipName": "HotBar_0.1.2.zip",
+    "zipSize": 881215,
+    "zipUrl": "https://github.com/jamesplotts/hotbar/releases/download/v0.1.2/HotBar_0.1.2.zip"
+  },
+  {
+    "slug": "anticipation",
+    "title": "Anticipation",
+    "category": "Operations & Automation",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#6fc3d2",
+    "badge": "Interchange Tracker",
+    "tagline": "Cars you send off through an interchange, and exactly when they\u2019ll be back.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Everything off the railroad",
+        "s": "Grouped by the interchange it returns to"
+      },
+      {
+        "t": "What it went for",
+        "s": "Coal, diesel, ties, ballast, parts, and from whom"
+      },
+      {
+        "t": "When it\u2019s back",
+        "s": "Day, time and a live countdown to the next service"
+      },
+      {
+        "t": "Held over alerts",
+        "s": "Flags cars a full interchange couldn\u2019t take yet"
+      },
+      {
+        "t": "Load Broker integration",
+        "s": "Shows carloads ordered through Load Broker automatically"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/anticipation.webp",
+        "pos": "50% 10%",
+        "caption": "Anticipation window showing off-railroad cars and arrival countdowns"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/anticipation",
+    "version": "v0.2.2",
+    "publishedAt": "2026-11-30T04:41:40Z",
+    "releaseUrl": "https://github.com/jamesplotts/anticipation/releases/tag/v0.2.2",
+    "zipName": "Anticipation_0.2.2.zip",
+    "zipSize": 17920,
+    "zipUrl": "https://github.com/jamesplotts/anticipation/releases/download/v0.2.2/Anticipation_0.2.2.zip"
+  },
+  {
+    "slug": "mapenhancer",
+    "title": "Map Enhancer",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#4fa9dc",
+    "badge": "Vanguard MIT Fork \u00b7 0.6.3+",
+    "tagline": "Vanguard\u2019s open-source MIT Map Enhancer, updated and kept working on Railroader 0.6.3+.",
+    "requirements": [
+      "Railroader 0.6.3+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Track colors",
+        "s": "Mainline, branch, industrial and passenger coloring"
+      },
+      {
+        "t": "Junction & turntable markers",
+        "s": "Click turntable circles directly on the map to turn them"
+      },
+      {
+        "t": "Train details on hover",
+        "s": "Crew, fuel, stats, consist and destinations"
+      },
+      {
+        "t": "Grades",
+        "s": "Under the pointer, or as a color overlay"
+      },
+      {
+        "t": "Fixed for 0.6.3+",
+        "s": "Saves load cleanly; no markers drawn on unopened track"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/mapenhancer.webp",
+        "pos": "50% 50%",
+        "caption": "Enhanced map with colored track types, markers, and hover details"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/mapenhancer",
+    "version": "v2.2.0",
+    "publishedAt": "2026-11-22T21:27:36Z",
+    "releaseUrl": "https://github.com/jamesplotts/mapenhancer/releases/tag/v2.2.0",
+    "zipName": "MapEnhancer_2.2.0.zip",
+    "zipSize": 879097,
+    "zipUrl": "https://github.com/jamesplotts/mapenhancer/releases/download/v2.2.0/MapEnhancer_2.2.0.zip"
+  },
+  {
+    "slug": "mapbutton",
+    "title": "Map Button",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#d9534a",
+    "badge": "Tiny \u00b7 No Harmony",
+    "tagline": "A little map in the corner of the screen. Click it, and there\u2019s the map.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Always within reach",
+        "s": "Upper-left corner, out of the way"
+      },
+      {
+        "t": "See-through",
+        "s": "Brightens smoothly when the mouse is over it"
+      },
+      {
+        "t": "One click",
+        "s": "Opens the game\u2019s own map window"
+      },
+      {
+        "t": "Hides with the map open",
+        "s": "Back again when you close it"
+      },
+      {
+        "t": "Ultra lightweight",
+        "s": "One small DLL, no Harmony, no external image files"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/mapbutton.webp",
+        "pos": "50% 50%",
+        "caption": "Subtle upper-left Map Button overlay in Railroader"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/mapbutton",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-22T20:22:37Z",
+    "releaseUrl": "https://github.com/jamesplotts/mapbutton/releases/tag/v0.1.0",
+    "zipName": "MapButton_0.1.0.zip",
+    "zipSize": 5032,
+    "zipUrl": "https://github.com/jamesplotts/mapbutton/releases/download/v0.1.0/MapButton_0.1.0.zip"
+  },
+  {
+    "slug": "recallviewpoint",
+    "title": "Recall Viewpoint",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#e0a85a",
+    "badge": "Ctrl + B Camera Back",
+    "tagline": "Jumped the camera somewhere? Ctrl+B takes you right back to where you were.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Follow buttons",
+        "s": "Works with Engine Roster and car window Follow jumps"
+      },
+      {
+        "t": "Map Ctrl+click",
+        "s": "Also remembers search, link, and Locations jumps"
+      },
+      {
+        "t": "HotBar & mod jumps",
+        "s": "Works with HotBar and other camera-jumping mods"
+      },
+      {
+        "t": "20-view history",
+        "s": "Press Ctrl+B repeatedly to step back through the last 20 views"
+      },
+      {
+        "t": "Just as you left it",
+        "s": "Restores the exact car followed, camera angle, or on-foot view"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/recallviewpoint.webp",
+        "pos": "50% 55%",
+        "caption": "Jumping between yard locations and returning with Ctrl+B"
+      },
+      {
+        "src": "images/recallviewpoint-2.webp",
+        "pos": "50% 50%",
+        "caption": "Previous camera viewpoint restored instantly"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/recallviewpoint",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-22T19:36:11Z",
+    "releaseUrl": "https://github.com/jamesplotts/recallviewpoint/releases/tag/v0.1.0",
+    "zipName": "RecallViewpoint_0.1.0.zip",
+    "zipSize": 872412,
+    "zipUrl": "https://github.com/jamesplotts/recallviewpoint/releases/download/v0.1.0/RecallViewpoint_0.1.0.zip"
+  },
+  {
+    "slug": "wittiersawmillrunaround",
+    "title": "Whittier Saw Mill Runaround",
+    "category": "Industries & Track",
+    "kind": "data",
+    "mow": true,
+    "accent": "#c98a4b",
+    "badge": "Data Mod \u00b7 No DLL",
+    "tagline": "A runaround beside the saw mill lead. Run your engine around the log cars right there, no trip to the wye.",
+    "requirements": [
+      "Railroader 0.6+"
+    ],
+    "features": [
+      {
+        "t": "Two new switches",
+        "s": "Above and below the mill\u2019s spur switches"
+      },
+      {
+        "t": "295 m switch to switch",
+        "s": "About 230 m clear standing room for cars"
+      },
+      {
+        "t": "Gentle curves",
+        "s": "About 155 m radius, graded level with the lead"
+      },
+      {
+        "t": "Chilly\u2019s Sawmill compatible",
+        "s": "Automatically switches to an alternate layout if Chilly\u2019s mod is installed"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/wittiersawmillrunaround.webp",
+        "pos": "50% 50%",
+        "caption": "Runaround track beside the Whittier Saw Mill lead"
+      },
+      {
+        "src": "images/wittiersawmillrunaround-2.webp",
+        "pos": "50% 45%",
+        "caption": "Track alignment and switch placement"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/wittiersawmillrunaround",
+    "version": "v0.2.0",
+    "publishedAt": "2026-11-21T21:15:37Z",
+    "releaseUrl": "https://github.com/jamesplotts/wittiersawmillrunaround/releases/tag/v0.2.0",
+    "zipName": "WittierSawmillRunaround_0.2.0.zip",
+    "zipSize": 5630,
+    "zipUrl": "https://github.com/jamesplotts/wittiersawmillrunaround/releases/download/v0.2.0/WittierSawmillRunaround_0.2.0.zip"
+  },
+  {
+    "slug": "quicktab",
+    "title": "Quick Tab",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#6ab4c8",
+    "badge": "Right-Click to Tab",
+    "tagline": "Right-click a car and open its window straight on the tab you came for.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Waybill",
+        "s": "Freight cars open directly on the Operations tab"
+      },
+      {
+        "t": "Passengers",
+        "s": "Coaches open directly on the Passenger tab"
+      },
+      {
+        "t": "MOW",
+        "s": "Work cars open directly on the MOW tab"
+      },
+      {
+        "t": "Ctrl+click shortcut",
+        "s": "Ctrl+click a car to jump straight to the right tab"
+      },
+      {
+        "t": "Stays out of the way",
+        "s": "No extra clutter on locos, tenders or cabooses"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/quicktab.webp",
+        "pos": "50% 50%",
+        "caption": "Car right-click menu opening straight to the relevant tab"
+      },
+      {
+        "src": "images/quicktab-2.webp",
+        "pos": "50% 45%",
+        "caption": "Waybill / Passenger / MOW quick access"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/quicktab",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-21T19:35:00Z",
+    "releaseUrl": "https://github.com/jamesplotts/quicktab/releases/tag/v0.1.0",
+    "zipName": "QuickTab_0.1.0.zip",
+    "zipSize": 870988,
+    "zipUrl": "https://github.com/jamesplotts/quicktab/releases/download/v0.1.0/QuickTab_0.1.0.zip"
+  },
+  {
+    "slug": "loadbroker",
+    "title": "Load Broker",
+    "category": "Operations & Automation",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#8cc46a",
+    "badge": "One-Click Carloads",
+    "tagline": "Order a carload right from the interchange price list. It\u2019s on your railroad in a few days.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "A + on every load",
+        "s": "Beside each row of an interchange\u2019s price list"
+      },
+      {
+        "t": "Pay at the counter",
+        "s": "Listed price off your balance; greyed out if you\u2019re short"
+      },
+      {
+        "t": "Here in 1\u20133 days",
+        "s": "Arrives as a loaded car from a connecting railroad"
+      },
+      {
+        "t": "Leased while loaded",
+        "s": "Route it, unload it, and work trains can draw from it"
+      },
+      {
+        "t": "Empties go home free",
+        "s": "Send empty cars back through the interchange at no charge"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/loadbroker.webp",
+        "pos": "50% 50%",
+        "caption": "Order button beside every load on the interchange price list"
+      },
+      {
+        "src": "images/loadbroker-2.webp",
+        "pos": "0% 60%",
+        "caption": "Order confirmation and delivery tracking"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/loadbroker",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-21T11:58:58Z",
+    "releaseUrl": "https://github.com/jamesplotts/loadbroker/releases/tag/v0.1.0",
+    "zipName": "LoadBroker_0.1.0.zip",
+    "zipSize": 877818,
+    "zipUrl": "https://github.com/jamesplotts/loadbroker/releases/download/v0.1.0/LoadBroker_0.1.0.zip"
+  },
+  {
+    "slug": "rostertip",
+    "title": "RosterTip",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#9cc7e8",
+    "badge": "Engine Roster Hover",
+    "tagline": "Hover an engine in the Engine Roster and see its whole train: every car, where it\u2019s going, and what the engines can pull.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Whole train as icons",
+        "s": "Engines and cars, color-coded by destination"
+      },
+      {
+        "t": "Fuel and water",
+        "s": "Shows both the locomotive\u2019s and its tender\u2019s supply"
+      },
+      {
+        "t": "Size and loads",
+        "s": "Cars, tons, length, loaded and empty counts"
+      },
+      {
+        "t": "Ruling grade",
+        "s": "Calculates the steepest grade the train can pull at 10 mph"
+      },
+      {
+        "t": "Pairs with PipTip & ETA",
+        "s": "Shows ETA line automatically when ETA is installed"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/rostertip.webp",
+        "pos": "50% 50%",
+        "caption": "Engine Roster hover tooltip showing the full consist"
+      },
+      {
+        "src": "images/rostertip-2.webp",
+        "pos": "50% 50%",
+        "caption": "Detailed train metrics, fuel, and ruling grade readout"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/rostertip",
+    "version": "v0.1.1",
+    "publishedAt": "2026-11-19T02:25:01Z",
+    "releaseUrl": "https://github.com/jamesplotts/rostertip/releases/tag/v0.1.1",
+    "zipName": "RosterTip_0.1.1.zip",
+    "zipSize": 883173,
+    "zipUrl": "https://github.com/jamesplotts/rostertip/releases/download/v0.1.1/RosterTip_0.1.1.zip"
+  },
+  {
+    "slug": "eta",
+    "title": "ETA",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#e8a13c",
+    "badge": "Waypoint Arrival Time",
+    "tagline": "When will the train reach its waypoint? It\u2019s right there in the locomotive window.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Arrival time",
+        "s": "On the game clock, computed from average train speed"
+      },
+      {
+        "t": "Distance to go",
+        "s": "Uses the Auto Engineer\u2019s own route distance"
+      },
+      {
+        "t": "Clean indicators",
+        "s": "Shows \u221e when set to 0 mph and --:-- while stopped"
+      },
+      {
+        "t": "Hover the engine name",
+        "s": "Crew, ETA, loads, condition and full consist callout"
+      },
+      {
+        "t": "RosterTip integration",
+        "s": "Displays the same ETA line inside RosterTip hovers"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/eta.webp",
+        "pos": "50% 50%",
+        "caption": "ETA and remaining distance shown directly in the locomotive window"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/eta",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-19T01:44:22Z",
+    "releaseUrl": "https://github.com/jamesplotts/eta/releases/tag/v0.1.0",
+    "zipName": "ETA_0.1.0.zip",
+    "zipSize": 17324,
+    "zipUrl": "https://github.com/jamesplotts/eta/releases/download/v0.1.0/ETA_0.1.0.zip"
+  },
+  {
+    "slug": "sylvacrossover",
+    "title": "Sylva Yard Crossover",
+    "category": "Industries & Track",
+    "kind": "data",
+    "mow": true,
+    "accent": "#f0965a",
+    "badge": "Data Mod \u00b7 No DLL",
+    "tagline": "A crossover between the paperboard lead and the siding at the north end of the Sylva yard. Switch the mill without fouling the main.",
+    "requirements": [
+      "Railroader 0.6+"
+    ],
+    "features": [
+      {
+        "t": "Two new switches",
+        "s": "Connects the paperboard lead directly to the main\u2019s siding"
+      },
+      {
+        "t": "217 m gentle S-curve",
+        "s": "No tighter than ~1200 m radius, level through both frogs"
+      },
+      {
+        "t": "Clear of the main",
+        "s": "At least 4.4 m clearance, threading neatly between existing switches"
+      },
+      {
+        "t": "Full frog & stand geometry",
+        "s": "Both switches render with proper points, frogs and stands"
+      },
+      {
+        "t": "Existing tracks preserved",
+        "s": "Split in place within 9 cm without disturbing parked cars"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/sylvacrossover.webp",
+        "pos": "50% 50%",
+        "caption": "Sylva Yard Crossover connecting the paperboard lead to the siding"
+      },
+      {
+        "src": "images/sylvacrossover-2.webp",
+        "pos": "50% 55%",
+        "caption": "Track layout diagram of the crossover"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/sylvacrossover",
+    "version": "v0.1.2",
+    "publishedAt": "2026-11-17T23:32:56Z",
+    "releaseUrl": "https://github.com/jamesplotts/sylvacrossover/releases/tag/v0.1.2",
+    "zipName": "SylvaCrossover_0.1.2.zip",
+    "zipSize": 4026,
+    "zipUrl": "https://github.com/jamesplotts/sylvacrossover/releases/download/v0.1.2/SylvaCrossover_0.1.2.zip"
+  },
+  {
+    "slug": "destination",
+    "title": "Destination",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#e08a5a",
+    "badge": "One-Click Locate",
+    "tagline": "Right-click a car, pick Destination, and the camera jumps to where it\u2019s bound.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "In the right-click menu",
+        "s": "Beside Inspect and Select, with the game\u2019s Locate icon"
+      },
+      {
+        "t": "Follows the waybill",
+        "s": "Handles When Empty, When Loaded and equipment sales"
+      },
+      {
+        "t": "Repair Destination",
+        "s": "Falls back to repair track when a car has no waybill"
+      },
+      {
+        "t": "Work cars supported",
+        "s": "Coupled-to destinations jump straight to the target car"
+      },
+      {
+        "t": "Zero clutter",
+        "s": "Cars without a destination keep the untouched vanilla menu"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/destination.webp",
+        "pos": "50% 50%",
+        "caption": "Destination action in the car right-click menu"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/destination",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-17T04:25:36Z",
+    "releaseUrl": "https://github.com/jamesplotts/destination/releases/tag/v0.1.0",
+    "zipName": "Destination_0.1.0.zip",
+    "zipSize": 871136,
+    "zipUrl": "https://github.com/jamesplotts/destination/releases/download/v0.1.0/Destination_0.1.0.zip"
+  },
+  {
+    "slug": "riogrande-rolling-stock",
+    "title": "Rio Grande Rolling Stock",
+    "category": "Locomotives, Stock & Liveries",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#f07d1a",
+    "badge": "Folio-Built Stock Cars",
+    "tagline": "D&RGW stock cars built from the railroad\u2019s own folio diagrams, in Rio Grande black.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "39000 Stock Car",
+        "s": "40 ft single-deck stock car built in 1937 on Andrews trucks"
+      },
+      {
+        "t": "36000 Double Deck",
+        "s": "Built 1939\u201340 with two decks, steel ends, and Bettendorf trucks"
+      },
+      {
+        "t": "Flying Rio Grande lettering",
+        "s": "White lettering recreated from historical photos of stock car 5706"
+      },
+      {
+        "t": "Working brake gear",
+        "s": "Animated levers and rigging move as brakes apply and release"
+      },
+      {
+        "t": "Customizable",
+        "s": "Repaint colours and reporting marks in the Customize window"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/riogrande-rolling-stock.webp",
+        "pos": "50% 40%",
+        "caption": "D&RGW 39000 and 36000 double-deck stock cars"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/riogrande-rolling-stock",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-14T02:57:27Z",
+    "releaseUrl": "https://github.com/jamesplotts/riogrande-rolling-stock/releases/tag/v0.1.0",
+    "zipName": "RioGrandeStock_0.1.0.zip",
+    "zipSize": 1058266,
+    "zipUrl": "https://github.com/jamesplotts/riogrande-rolling-stock/releases/download/v0.1.0/RioGrandeStock_0.1.0.zip"
+  },
+  {
+    "slug": "piptip",
+    "title": "PipTip",
+    "category": "UI, Map & Camera",
+    "kind": "dll",
+    "mow": true,
+    "accent": "#e3b25a",
+    "badge": "Car Pip Tooltips & Menu",
+    "tagline": "Every car in the train, one hover away: what it carries, where it\u2019s bound, and how it\u2019s holding up.",
+    "requirements": [
+      "Railroader 0.6+ (Allow Unsafe DLL Mods)"
+    ],
+    "features": [
+      {
+        "t": "Hover a car pip",
+        "s": "Load, destination, condition and wheel bearing oil at a glance"
+      },
+      {
+        "t": "Hover an engine pip",
+        "s": "Coal and water levels, whole train summary, and ruling grade"
+      },
+      {
+        "t": "Passenger counts",
+        "s": "How many aboard and which stations they\u2019re bound for"
+      },
+      {
+        "t": "Right-click a pip",
+        "s": "Inspect, select, bleed air, toggle handbrake, or uncouple"
+      },
+      {
+        "t": "Clean compatibility",
+        "s": "Ready for 0.6.3+ and leaves Tab tags untouched"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/piptip.webp",
+        "pos": "50% 50%",
+        "caption": "Rich tooltip when hovering a car pip in the train bar"
+      },
+      {
+        "src": "images/piptip-2.webp",
+        "pos": "50% 50%",
+        "caption": "Right-click car action menu on any pip"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/piptip",
+    "version": "v0.1.1",
+    "publishedAt": "2026-11-05T04:31:00Z",
+    "releaseUrl": "https://github.com/jamesplotts/piptip/releases/tag/v0.1.1",
+    "zipName": "PipTip_0.1.1.zip",
+    "zipSize": 878861,
+    "zipUrl": "https://github.com/jamesplotts/piptip/releases/download/v0.1.1/PipTip_0.1.1.zip"
+  },
+  {
+    "slug": "sylvatie",
+    "title": "Sylva Tie-In",
+    "category": "Industries & Track",
+    "kind": "data",
+    "mow": true,
+    "accent": "#7cc48a",
+    "badge": "Data Mod \u00b7 No DLL",
+    "tagline": "The paperboard stub east of Sylva depot now runs on to the main. Head west without a runaround.",
+    "requirements": [
+      "Railroader 0.6+"
+    ],
+    "features": [
+      {
+        "t": "New switch on the main",
+        "s": "Just east of the bridge by Sylva Coal & Lumber"
+      },
+      {
+        "t": "225 m of new track",
+        "s": "Runs parallel beside the main, minimum 200 m curve radius"
+      },
+      {
+        "t": "Gentle grade",
+        "s": "No steeper than 0.87% dropping smoothly to the main"
+      },
+      {
+        "t": "Chip mill road moved",
+        "s": "Shifted 9 m north with lowered terrain to match"
+      },
+      {
+        "t": "Milestone integrated",
+        "s": "Built with the Sylva paperboard trackage milestone"
+      }
+    ],
+    "shots": [
+      {
+        "src": "images/sylvatie.webp",
+        "pos": "50% 50%",
+        "caption": "Paperboard stub tied directly into the Sylva mainline"
+      },
+      {
+        "src": "images/sylvatie-2.webp",
+        "pos": "50% 50%",
+        "caption": "Track alignment beside the main line"
+      }
+    ],
+    "repo": "https://github.com/jamesplotts/sylvatie",
+    "version": "v0.1.0",
+    "publishedAt": "2026-11-05T01:46:28Z",
+    "releaseUrl": "https://github.com/jamesplotts/sylvatie/releases/tag/v0.1.0",
+    "zipName": "SylvaTie_0.1.0.zip",
+    "zipSize": 4019,
+    "zipUrl": "https://github.com/jamesplotts/sylvatie/releases/download/v0.1.0/SylvaTie_0.1.0.zip"
+  }
+]
