@@ -1,17 +1,5 @@
-# Railroader Mods Catalog
+# Railroader mod catalog (moved)
 
-Static GitHub Pages catalog for [jamesplotts](https://github.com/jamesplotts)'s open-source **Railroader 0.6+ (Maintenance of Way)** mods.
+This catalog has moved to **[railroadermods.com](https://railroadermods.com/)**, a community registry for Railroader mods with virus-scanned releases and the [Switchyard mod manager](https://github.com/jamesplotts/switchyard).
 
-**Live site:** https://jamesplotts.github.io/railroader-mods/
-
-## Updating Release Versions
-
-Whenever you publish a new GitHub Release on any mod repository, refresh `mods.json` and push:
-
-```bash
-python3 scripts/sync_releases.py
-git commit -am "Sync latest mod releases"
-git push
-```
-
-GitHub Actions automatically redeploys GitHub Pages on every push to `main`.
+Old links (`jamesplotts.github.io/railroader-mods/#mod=<name>`) redirect to the same mod on railroadermods.com.

@@ -1,234 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Railroader Mods — jamesplotts</title>
-  <meta name="description" content="Open-source Railroader 0.6+ (Maintenance of Way) mods by jamesplotts: industries, trackwork, locomotives, liveries, operations automation, and UI utilities.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Railroader Mods — jamesplotts">
-  <meta property="og:description" content="22 open-source Railroader 0.6+ mods with direct GitHub Release downloads: Ela Meat Packing Plant, Conductor, Graffiti, Rio Grande Liveries, Rotary Snow Plow, and more.">
-  <meta property="og:image" content="https://jamesplotts.github.io/railroader-mods/images/ela-meat-packing.webp">
-  <meta name="theme-color" content="#151412">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moved to RailroaderMods.com</title>
+<link rel="canonical" href="https://railroadermods.com/">
+<meta name="robots" content="noindex, follow">
+<script>
+  // Old catalog links look like #mod=<slug>; send them to the same mod's page.
+  (function () {
+    var m = location.hash.match(/^#mod=([a-z0-9-]+)$/i);
+    var target = 'https://railroadermods.com/' + (m ? 'mod/' + m[1].toLowerCase() : '');
+    location.replace(target);
+  })();
+</script>
+<meta http-equiv="refresh" content="0; url=https://railroadermods.com/">
+<style>
+  body { background: #151412; color: #f4ecde; font: 18px/1.5 system-ui, sans-serif; display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 0 16px; }
+  a { color: #f07d1a; }
+</style>
 </head>
 <body>
-  <div class="chevron-band" aria-hidden="true">
-    <i class="stripe left"></i>
-    <i class="stripe right"></i>
-  </div>
-
-  <header class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <div class="eyebrow">
-          <span>RAILROADER 0.6+ CATALOG</span>
-          <span class="pill-mow">MOW COMPATIBLE</span>
-        </div>
-        <h1>Railroader <span>Mods</span></h1>
-        <div class="hero-rule"></div>
-        <p class="hero-lead">
-          Open-source industries, trackwork, rolling stock, liveries, operations automation, and UI tools for
-          <strong>Railroader 0.6 (Maintenance of Way)</strong> — direct GitHub Release downloads, MIT licensed, no mod manager required.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#catalog">Browse All Mods</a>
-          <a class="btn btn-ghost" href="#install-guide">Install Guide</a>
-          <a class="btn btn-ghost" href="https://github.com/jamesplotts?tab=repositories" target="_blank" rel="noopener">GitHub Profile</a>
-        </div>
-      </div>
-
-      <aside class="hero-badge" aria-label="Catalog summary">
-        <div class="nose-badge">
-          <i class="s tl"></i><i class="s tr"></i><i class="s bl"></i><i class="s br"></i>
-          <small>BY JAMESPLOTTS</small>
-          <strong id="stat-count">22 MODS</strong>
-          <div class="nose-meta">
-            <span><b id="stat-dll">18</b> DLL Mods</span>
-            <em>·</em>
-            <span><b id="stat-data">4</b> Data Mods</span>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </header>
-
-  <section class="controls-bar" id="catalog" aria-label="Filter and search mods">
-    <div class="wrap controls-inner">
-      <div class="category-tabs" id="category-tabs" role="tablist" aria-label="Mod categories"></div>
-
-      <div class="controls-right">
-        <div class="kind-pills" role="group" aria-label="Mod type filter">
-          <button type="button" class="kind-pill active" data-kind="all">All Types</button>
-          <button type="button" class="kind-pill" data-kind="data">Data Only (No DLL)</button>
-          <button type="button" class="kind-pill" data-kind="dll">DLL Mods</button>
-        </div>
-
-        <label class="search-box" aria-label="Search mods">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="11" cy="11" r="7"></circle>
-            <path d="m20 20-3.8-3.8"></path>
-          </svg>
-          <input id="search-input" type="search" placeholder="Search mods, features… (/)" autocomplete="off">
-        </label>
-
-        <label class="sort-box" aria-label="Sort mods">
-          <select id="sort-select">
-            <option value="updated">Newest Updated</option>
-            <option value="alpha">Alphabetical (A–Z)</option>
-            <option value="category">By Category</option>
-          </select>
-        </label>
-      </div>
-    </div>
-  </section>
-
-  <main class="wrap main-content">
-    <div class="results-meta">
-      <p id="results-summary">Loading mods…</p>
-      <button type="button" id="reset-filters" class="link-btn" hidden>Reset filters</button>
-    </div>
-
-    <div class="mod-grid" id="mod-grid" aria-live="polite"></div>
-
-    <div class="empty-state" id="empty-state" hidden>
-      <h2>No mods match your filter</h2>
-      <p>Try clearing your search query or switching back to All Categories.</p>
-      <button type="button" class="btn btn-primary" id="empty-reset">Show All Mods</button>
-    </div>
-
-    <section class="install-section" id="install-guide">
-      <div class="section-head">
-        <div class="eyebrow">HOW TO INSTALL</div>
-        <h2>Native Railroader 0.6+ Mod Loading</h2>
-        <p>Every mod on this page packages directly for Railroader’s built-in 0.6 mod loader — no third-party mod manager needed.</p>
-      </div>
-
-      <div class="install-grid">
-        <article class="install-card">
-          <div class="step-num">01</div>
-          <h3>Download &amp; Unzip</h3>
-          <p>Click <strong>Download</strong> on any mod to grab its latest release <code>.zip</code> directly from GitHub, then extract its folder into your Railroader <code>Mods</code> folder:</p>
-          <div class="path-block">
-            <span class="path-label">Windows</span>
-            <code>Documents\Railroader\Mods\</code>
-          </div>
-          <div class="path-block">
-            <span class="path-label">Linux (Steam / Proton)</span>
-            <code>~/.local/share/Steam/steamapps/compatdata/1683150/pfx/drive_c/users/steamuser/Documents/Railroader/Mods/</code>
-          </div>
-        </article>
-
-        <article class="install-card">
-          <div class="step-num">02</div>
-          <h3>Enable Unsafe DLL Mods (DLL Mods Only)</h3>
-          <p>Mods tagged <span class="inline-tag tag-data">Data Mod</span> need no extra settings. For mods tagged <span class="inline-tag tag-dll">DLL Mod</span>, enable DLL loading once in Railroader:</p>
-          <ol class="step-list">
-            <li>Open <strong>Preferences → Features → Experimental</strong></li>
-            <li>Turn on <strong>Allow Unsafe DLL Mods</strong></li>
-            <li>Restart Railroader</li>
-          </ol>
-        </article>
-
-        <article class="install-card">
-          <div class="step-num">03</div>
-          <h3>Activate in Main Menu</h3>
-          <p>From the Railroader Main Menu, open <strong>Mods</strong>, enable the mods you extracted, and click <strong>Apply</strong>. Every mod includes its full C# / JSON source on GitHub under the MIT license.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <strong>Railroader Mods by jamesplotts</strong>
-        <p class="footer-note">Independent community mods for Railroader 0.6+. Not affiliated with Giraffe Lab LLC.</p>
-      </div>
-      <div class="footer-links">
-        <a href="https://github.com/jamesplotts/railroader-mods" target="_blank" rel="noopener">Catalog Source</a>
-        <a href="https://github.com/jamesplotts?tab=repositories" target="_blank" rel="noopener">All GitHub Repos</a>
-        <a href="#install-guide">Install Guide</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Mod Detail Modal -->
-  <div class="modal-backdrop" id="mod-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-dialog">
-      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <path d="M6 6l12 12M18 6L6 18"></path>
-        </svg>
-      </button>
-
-      <div class="modal-gallery">
-        <div class="modal-stage">
-          <img id="modal-img" src="" alt="">
-          <button type="button" class="gallery-nav prev" id="gallery-prev" aria-label="Previous screenshot" hidden>&#8249;</button>
-          <button type="button" class="gallery-nav next" id="gallery-next" aria-label="Next screenshot" hidden>&#8250;</button>
-        </div>
-        <div class="modal-caption-row">
-          <span id="modal-caption"></span>
-          <div class="gallery-thumbs" id="gallery-thumbs"></div>
-        </div>
-      </div>
-
-      <div class="modal-body">
-        <div class="modal-top-badges" id="modal-badges"></div>
-        <h2 id="modal-title"></h2>
-        <p class="modal-tagline" id="modal-tagline"></p>
-
-        <div class="modal-actions">
-          <a id="modal-download" class="btn btn-primary" href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"></path>
-            </svg>
-            <span id="modal-download-label">Download</span>
-          </a>
-          <a id="modal-repo" class="btn btn-ghost" href="#" target="_blank" rel="noopener">GitHub Repo</a>
-          <a id="modal-release" class="btn btn-ghost" href="#" target="_blank" rel="noopener">Release Notes</a>
-          <button type="button" id="modal-copy-link" class="btn btn-ghost">Copy Link</button>
-        </div>
-
-        <div class="modal-columns">
-          <div>
-            <h3>Key Features</h3>
-            <ul class="feature-list" id="modal-features"></ul>
-          </div>
-          <div>
-            <h3>Requirements &amp; Info</h3>
-            <ul class="req-list" id="modal-reqs"></ul>
-            <dl class="meta-dl" id="modal-meta"></dl>
-          </div>
-        </div>
-
-        <section class="modal-section" id="modal-description-wrap" hidden>
-          <h3>Description</h3>
-          <div class="modal-description" id="modal-description"></div>
-        </section>
-
-        <section class="modal-section modal-ai-box" id="modal-ai-wrap" hidden>
-          <h3>How AI Was Used</h3>
-          <div class="modal-ai" id="modal-ai"></div>
-        </section>
-
-        <section class="modal-section modal-discussion-section" id="modal-discussion-wrap">
-          <div class="modal-section-head">
-            <h3>Reactions, Comments &amp; Bug Reports</h3>
-            <a class="discussion-link" href="https://github.com/jamesplotts/railroader-mods/discussions" target="_blank" rel="noopener">All Discussions ↗</a>
-          </div>
-          <p class="discussion-note">Vote with 👍 / 👎 reactions or post feedback and bug reports below using your GitHub account.</p>
-          <div class="giscus-host" id="modal-giscus"></div>
-        </section>
-      </div>
-    </div>
-  </div>
-
-  <script src="app.js" defer></script>
+  <p>The Railroader mod catalog has moved to <a href="https://railroadermods.com/">railroadermods.com</a>.</p>
 </body>
 </html>
